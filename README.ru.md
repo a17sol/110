@@ -2,7 +2,7 @@
 
 [English](README.md) | Русский
 
-Статьи на Хабре: [1](https://habr.com/ru/articles/1105190), [2](https://habr.com/ru/articles/1105450/), [3]()
+Статьи на Хабре: [1](https://habr.com/ru/articles/1105190), [2](https://habr.com/ru/articles/1105450/), [3](https://habr.com/ru/articles/1107316/)
 
 Этот проект — реализация клеточного автомата "Правило 110" на микросхемах мелкой логики 4000-й серии.
 

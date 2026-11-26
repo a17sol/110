@@ -2,7 +2,7 @@
 
 English | [Русский](README.ru.md)
 
-Articles on Habr (in Russian): [1](https://habr.com/ru/articles/1105190), [2](https://habr.com/ru/articles/1105450/), [3]()
+Articles on Habr (in Russian): [1](https://habr.com/ru/articles/1105190), [2](https://habr.com/ru/articles/1105450/), [3](https://habr.com/ru/articles/1107316/)
 
 This project implements the Rule 110 cellular automaton using standard 4000-series CMOS logic ICs.
 
